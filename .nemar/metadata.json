@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yan Zhang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/5wc7rpzjby.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.17632/n4cbpv9g69.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2026.121964",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001311",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001311",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Distinct Frontal Lobe Subregions Mediate the Emergence and Reporting of Visual Consciousness",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "39.70 GB (526 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw 64-channel, 2000 Hz scalp EEG from 30 healthy adults performing no-report and report peripheral fearful-face detection tasks across five sequential sessions (262 runs, about 23 hours). The paradigm uses QUEST-calibrated near-threshold faces to separate the emergence of visual consciousness from its behavioral report, with the aim of dissociating the contributions of frontal lobe subregions. Data from two companion Mendeley Data releases are unified into a de-identified BIDS-EEG BrainVision dataset. The associated NeuroImage (2026) paper is authored by Yan Zhang, Xiarong Li, Zhenlan Jin, Junjun Zhang, and Ling Li.",
+  "methods_description": "EEG was recorded with an ANT Neuro eego mylab amplifier and a waveguard 64 cap (63 EEG + 1 EOG channels, online Cz reference, 2000 Hz). Each participant completed a threshold calibration session using a QUEST staircase, followed by practice and main no-report sessions and practice and main report sessions. Fearful faces were presented for 50 ms in dynamic random-dot noise. Participants pressed the spacebar for red-fixation targets and, in report blocks, pressed F or J to report the hemifield of a consciously perceived face. Stimulus and response events were recorded as hardware triggers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "visual consciousness"
+    },
+    {
+      "term": "no-report paradigm"
+    },
+    {
+      "term": "Frontal Lobe",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005625"
+    },
+    {
+      "term": "fearful face detection"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "d0addbea506378fabc4ad7bbdf999f7e7347422f6b7871fc512f40b324a16ee0"
+}
