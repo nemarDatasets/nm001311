@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001311-blue)](https://doi.org/10.82901/nemar.nm001311)
+
 # Distinct Frontal Lobe Subregions Mediate the Emergence and Reporting of Visual Consciousness
 
 ## Overview
