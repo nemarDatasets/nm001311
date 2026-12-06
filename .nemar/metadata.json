@@ -1,9 +1,62 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Distinct Frontal Lobe Subregions Mediate the Emergence and Reporting of Visual Consciousness",
+  "description": "Raw 2,000 Hz 64-channel scalp EEG from 30 healthy adults performing no-report and report peripheral fearful-face detection tasks to investigate how distinct frontal lobe subregions mediate the emergence and reporting of visual consciousness. Data span five sequential sessions (threshold estimation, no-report and report practice, and main no-report and report sessions), totaling 262 runs and about 23 hours of recording. The recordings from two companion Mendeley Data releases are unified and de-identified in BIDS-EEG BrainVision format.",
+  "methods_description": "EEG was recorded with an ANT Neuro eego mylab amplifier and a waveguard 64 cap (63 EEG + 1 EOG channels, 2000 Hz, online Cz reference). Participants completed a QUEST adaptive staircase to estimate a 50% face-detection contrast threshold, followed by no-report and report sessions. Brief (50 ms) fearful faces were presented in dynamic random-dot noise, and red-fixation targets served as the behavioral control. In the report sessions, participants pressed F or J to indicate the visual hemifield of a consciously perceived face. Triggers were recorded as hardware markers.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yan Zhang": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "visual consciousness"
+    },
+    {
+      "term": "no-report paradigm"
+    },
+    {
+      "term": "frontal lobe"
+    },
+    {
+      "term": "fearful faces"
+    },
+    {
+      "term": "ERP"
+    },
+    {
+      "term": "visual awareness"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Frontal Lobe",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005625"
+    },
+    {
+      "term": "Facial Expression",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005149"
+    },
+    {
+      "term": "Fear",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005239"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/5wc7rpzjby.1",
@@ -31,14 +84,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Distinct Frontal Lobe Subregions Mediate the Emergence and Reporting of Visual Consciousness",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "39.70 GB (526 files)"
   ],
@@ -49,31 +99,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw 64-channel, 2000 Hz scalp EEG from 30 healthy adults performing no-report and report peripheral fearful-face detection tasks across five sequential sessions (262 runs, about 23 hours). The paradigm uses QUEST-calibrated near-threshold faces to separate the emergence of visual consciousness from its behavioral report, with the aim of dissociating the contributions of frontal lobe subregions. Data from two companion Mendeley Data releases are unified into a de-identified BIDS-EEG BrainVision dataset. The associated NeuroImage (2026) paper is authored by Yan Zhang, Xiarong Li, Zhenlan Jin, Junjun Zhang, and Ling Li.",
-  "methods_description": "EEG was recorded with an ANT Neuro eego mylab amplifier and a waveguard 64 cap (63 EEG + 1 EOG channels, online Cz reference, 2000 Hz). Each participant completed a threshold calibration session using a QUEST staircase, followed by practice and main no-report sessions and practice and main report sessions. Fearful faces were presented for 50 ms in dynamic random-dot noise. Participants pressed the spacebar for red-fixation targets and, in report blocks, pressed F or J to report the hemifield of a consciously perceived face. Stimulus and response events were recorded as hardware triggers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "visual consciousness"
-    },
-    {
-      "term": "no-report paradigm"
-    },
-    {
-      "term": "Frontal Lobe",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005625"
-    },
-    {
-      "term": "fearful face detection"
-    },
-    {
-      "term": "event-related potentials"
-    }
-  ],
-  "source_hash": "d0addbea506378fabc4ad7bbdf999f7e7347422f6b7871fc512f40b324a16ee0"
+  "source_hash": "9706568a91f0c0ff53b4d22ebdbf1c4a7dc3706035b826f6f0807ddfcb874ba2"
 }
