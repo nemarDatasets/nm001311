@@ -31,5 +31,6 @@
       "Name": "nemar-digestion-framework ANT Neuro CNT to BrainVision BIDS curator",
       "Description": "Unified Mendeley V1 eeg1 and eeg2 raw 2000 Hz 64-ch ANT Neuro eego mylab .cnt/.evt recordings into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG with verbatim Description.txt event semantics."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001311"
 }
