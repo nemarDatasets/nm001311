@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial unified BIDS-EEG curation of Mendeley Data V1 10.17632/5wc7rpzjby.1 and 10.17632/n4cbpv9g69.1 (30 healthy adults across 262 runs of 2000 Hz 64-ch ANT Neuro eego mylab EEG+EOG in threshold, no-report, and report visual consciousness tasks converted from .cnt to de-identified BrainVision).

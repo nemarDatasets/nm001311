@@ -1,0 +1,30 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-27_ses-noreport_task-noreport_run-03_eeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0
+Mk2=Stimulus,impedance,1,1,0
+Mk3=Stimulus,6,12407,1,0
+Mk4=Stimulus,9,26403,1,0
+Mk5=Stimulus,8,40398,1,0
+Mk6=Stimulus,8,54293,1,0
+Mk7=Stimulus,8,68189,1,0
+Mk8=Stimulus,6,82086,1,0
+Mk9=Stimulus,8,96080,1,0
+Mk10=Stimulus,8,109977,1,0
+Mk11=Stimulus,8,123872,1,0
+Mk12=Stimulus,8,137767,1,0
+Mk13=Stimulus,9,151664,1,0
+Mk14=Stimulus,8,165659,1,0
+Mk15=Stimulus,8,179556,1,0
+Mk16=Stimulus,8,193450,1,0
+Mk17=Stimulus,9,207346,1,0
+Mk18=Stimulus,6,221342,1,0
+Mk19=Stimulus,8,235337,1,0
+Mk20=Stimulus,6,249233,1,0
+Mk21=Stimulus,6,263229,1,0
+Mk22=Stimulus,8,277225,1,0
+Mk23=Stimulus,impedance,298847,1,0

@@ -1,0 +1,32 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Trigger or amplifier marker onset relative to the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Marker duration recorded in the ANT Neuro .cnt/.evt annotation stream",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "Event marker code",
+    "Description": "Experimental stimulus/response trigger codes documented in upstream Description.txt plus ANT Neuro eego mylab impedance check markers",
+    "Levels": {
+      "0006": "Red-fixation target stimulus onset (4-digit zero-padded form of trigger 6; central fixation dot turned red for 100 ms; Description.txt markred-fixation)",
+      "0008": "Fearful face stimulus onset (4-digit zero-padded form of trigger 8; CFAPS fearful face displayed for 50 ms in peripheral quadrant; Description.txt markface)",
+      "0009": "Null/baseline stimulus trial onset (4-digit zero-padded form of trigger 9; ongoing 10 Hz dynamic random-dot background; Description.txt markbaseline)",
+      "0016": "Participant spacebar keypress response to red-fixation target (4-digit zero-padded form of trigger 16; Description.txt contentToKeep_res_space)",
+      "0018": "Participant F-key response indicating conscious perception of face in left visual hemifield (4-digit zero-padded form of trigger 18; Description.txt contentToKeep_res_F)",
+      "0019": "Participant J-key response indicating conscious perception of face in right visual hemifield (4-digit zero-padded form of trigger 19; Description.txt contentToKeep_res_J)",
+      "16": "Participant spacebar keypress response to red-fixation target (Description.txt contentToKeep_res_space)",
+      "18": "Participant F-key response indicating conscious perception of face in left visual hemifield (Description.txt contentToKeep_res_F)",
+      "19": "Participant J-key response indicating conscious perception of face in right visual hemifield (Description.txt contentToKeep_res_J)",
+      "255": "not documented upstream",
+      "6": "Red-fixation target stimulus onset (central fixation dot turned red for 100 ms; Description.txt markred-fixation)",
+      "8": "Fearful face stimulus onset (CFAPS fearful face displayed for 50 ms in one of four peripheral quadrants embedded in 10 Hz dynamic random-dot noise; Description.txt markface)",
+      "9": "Null/baseline stimulus trial onset (ongoing 10 Hz dynamic random-dot background without red-fixation or face stimulus; Description.txt markbaseline)",
+      "impedance": "ANT Neuro eego mylab amplifier electrode impedance measurement marker"
+    }
+  }
+}

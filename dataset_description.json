@@ -1,0 +1,35 @@
+{
+  "Name": "Distinct Frontal Lobe Subregions Mediate the Emergence and Reporting of Visual Consciousness",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yan Zhang"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "All procedures were conducted in accordance with the Declaration of Helsinki and were approved by the Ethics Committee of the University of Electronic Science and Technology of China (Approval Number: (February 23, 2024) 106,142,024,022,328,012). All participants provided written informed consent after the nature and possible consequences of the study had been fully explained to them."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/5wc7rpzjby/1",
+      "DOI": "10.17632/5wc7rpzjby.1",
+      "Version": "1"
+    },
+    {
+      "URL": "https://data.mendeley.com/datasets/n4cbpv9g69/1",
+      "DOI": "10.17632/n4cbpv9g69.1",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2026.121964"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework ANT Neuro CNT to BrainVision BIDS curator",
+      "Description": "Unified Mendeley V1 eeg1 and eeg2 raw 2000 Hz 64-ch ANT Neuro eego mylab .cnt/.evt recordings into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG with verbatim Description.txt event semantics."
+    }
+  ]
+}

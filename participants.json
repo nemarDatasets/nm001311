@@ -1,0 +1,31 @@
+{
+  "sex": {
+    "Description": "Biological sex of participant",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Participant age at enrollment",
+    "Units": "years"
+  },
+  "threshold_face_quadrant": {
+    "Description": "Counterbalanced visual display quadrant in which fearful face stimuli were presented during Session 1 QUEST threshold assessment (Subjects_information.xlsx)",
+    "Levels": {
+      "upper_left": "Quadrant 1: upper-left visual quadrant (9.96 deg eccentricity)",
+      "lower_left": "Quadrant 2: lower-left visual quadrant (9.96 deg eccentricity)",
+      "upper_right": "Quadrant 3: upper-right visual quadrant (9.96 deg eccentricity)",
+      "lower_right": "Quadrant 4: lower-right visual quadrant (9.96 deg eccentricity)"
+    }
+  },
+  "protocol_note": {
+    "Description": "Session acquisition notes documented in upstream Description.txt and block duration inspection",
+    "Levels": {
+      "continuous_noreport_and_report_sessions_with_20_redfix_report_trials": "First two enrolled participants: No-Report and Report sessions were recorded continuously as single files rather than 3 separate block files, and the Report session included 20 red-fixation trials per block (Description.txt Note 1)",
+      "upstream_equipment_malfunction_in_threshold_and_noreport_sessions": "Third enrolled participant: EEG equipment malfunction affected Threshold-assessment, No-Report practice, and No-Report sessions (Description.txt Note 2)",
+      "truncated_recording_in_one_block": "Contains one truncated block recording (<60 s) in the upstream raw .cnt archive",
+      "standard_9_block_protocol": "Standard 9-file acquisition across all 5 sessions (1 threshold + 1 no-report practice + 3 no-report + 1 report practice + 3 report blocks)"
+    }
+  }
+}
